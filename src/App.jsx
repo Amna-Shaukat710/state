@@ -13,7 +13,8 @@ const App = () => {
   // function Decrement() {
   //   setCount(prev => prev - 1);
   // }
-  function openModel(){
+
+  function openModel() {
     setIsOpen(!IsOpen);
   }
 
@@ -45,18 +46,17 @@ const App = () => {
   // );
 // };
 
-  <div>
-    <button
-      onClick={openModel}
-      className="bg-amber-500 text-black px-4 py-2 rounded-lg mt-10 ml-10 cursor-pointer"
-    >
-      {IsOpen ? 'Close Model' : 'Open Model'}
-    </button>
+    <div>
+      <button
+        onClick={openModel}
+        className="bg-amber-500 text-black px-4 py-2 rounded-lg mt-10 ml-10 cursor-pointer"
+      >
+        {IsOpen ? 'Hide Model' : 'Show Model'}
+      </button>
 
-    {IsOpen && (
-      <Model />
-    )}
-  </div>
+      {IsOpen && <Model />}
+
+    </div>
   );
 };
 
