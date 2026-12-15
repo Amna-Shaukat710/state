@@ -25,14 +25,14 @@ const App = () => {
           onClick={Increment}
           className="bg-lime-500 text-black px-6 py-2 rounded-lg cursor-pointer"
         >
-          Increment +
+          Increment 
         </button>
 
         <button
           onClick={Decrement}
           className="bg-red-500 text-white px-6 py-2 rounded-lg cursor-pointer"
         >
-          Decrement -
+          Decrement 
         </button>
 
       </div>
